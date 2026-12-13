@@ -7,7 +7,7 @@ import os
 
 TEXT = (
     "★☆☆☆☆ He respawned into the same boss fireball eleven times, "
-    "called it 'learning the pattern,' then left me AFK in a poison swamp for dinner."
+    "called it 'learning the pattern,' then left me AFK in a poison swamp through dinner."
 )
 
 
